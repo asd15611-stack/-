@@ -1,22 +1,25 @@
-# 台股選股程式（GitHub 網頁版）
+# 台股選股程式（GitHub 自動更新版）
 
-靜態網頁，資料日期 2026-12-16，資料不會自動更新。內容：49 條選股條件（名稱、公式、照片原編號）、第 11／12／45／46／48 條名單、同時符合多條條件的股票置頂，名單可搜尋、排序。僅呈現篩選結果，不構成買賣建議。
+完整版：49 條條件全部可篩選、點股票看個股頁（還原日K線與 5/10/60/120/200 日均價、成交量與週轉率、每筆平均張數、外人持有、融資融券餘額，K 線可縮放），手機小程式版型。GitHub Actions 每週一至週五台灣時間晚上 10 點自動抓資料更新，不用手動換檔。
 
-## 上傳步驟（自己上傳到 GitHub Pages）
+## 上傳步驟
 
-1. 登入 GitHub，右上角「＋」→「New repository」。
-2. Repository name 取一個英文名字（例如 `taiwan-stock-screener`），選 **Public**（公開），按「Create repository」。
-3. 在新倉庫頁面按「uploading an existing file」或「Add file」→「Upload files」，把解壓縮出來的 **index.html** 和 **data.json** 兩個檔案拖進去（README.md 可傳可不傳），按「Commit changes」。
-4. 進倉庫的「Settings」→ 左邊選單「Pages」。
-5. 「Build and deployment」→ Source 選「Deploy from a branch」，Branch 選 **main**、資料夾選「/ (root)」，按「Save」。
-6. 等 1–2 分鐘，重新整理 Pages 設定頁，會出現網址，格式是：
-   `https://你的帳號.github.io/倉庫名/`
-   打開就是選股網頁，手機也能看，可以把網址傳給朋友。
+1. 到 GitHub 建一個新的**公開**倉庫（Repository），例如 `tai-gu-xuan-gu`，不要勾選加入 README。
+2. 解壓縮這個 zip，把裡面的檔案上傳到倉庫：
+   - `index.html`、`data.json`、`update.py`、`README.md`：在倉庫頁面按 **Add file → Upload files**，拖進去上傳。
+   - ⚠️ `.github/workflows/update.yml` 是隱藏資料夾，網頁拖曳上傳**很容易漏掉**。請改用這個方法：在倉庫頁面按 **Add file → Create new file**，檔名欄位輸入 `.github/workflows/update.yml`（輸入 `/` 會自動建資料夾），把 zip 裡那個檔案的內容全部貼上，按 **Commit changes**。
+   - （或用 GitHub Desktop 把整個資料夾 commit 上去，隱藏資料夾會一起上去。）
+3. 開啟網頁：倉庫 **Settings → Pages**，Source 選 **Deploy from a branch**，Branch 選 **main**、資料夾選 **/(root)**，按 **Save**。等 1–2 分鐘，網址是 `https://你的帳號.github.io/倉庫名/`。
+4. 開啟自動更新權限：倉庫 **Settings → Actions → General**，捲到最下面 **Workflow permissions**，選 **Read and write permissions**，按 **Save**。（沒開這個，自動更新跑完無法把新資料存回倉庫。）
+5. 第一次先手動跑一次：倉庫上方 **Actions** 分頁 → 左邊選「每日自動更新選股資料」→ 右邊 **Run workflow** → 綠色 **Run workflow** 按鈕。第一次要抓全市場約 2,000 檔近 2 年日線加融資法人資料，可能跑 20–60 分鐘，跑完網頁就是完整最新資料（49 條名單＋個股頁）。
+6. 之後每週一至週五晚上 10 點自動更新，不用再做任何事。假日沒開盤那天資料日期會停在最近交易日，屬正常。
 
-注意：免費版 GitHub Pages 是公開的，任何人有連結都能看。裡面只有選股條件和公開股價資料，沒有個人資料。
+## 資料與限制（老實說明）
 
-## 之後更新資料
-
-1. 跟小礦說「更新 GitHub 版資料」，小礦會給你一份新的 **data.json**（資料日期會更新）。
-2. 到倉庫頁面「Add file」→「Upload files」，上傳新的 data.json，GitHub 會問是否覆蓋，按「Commit changes」。
-3. 等 1–2 分鐘，網頁就是新資料，網址不變。index.html 不用重傳。
+- 日線與還原價：Yahoo Finance；公司清單與股數：證交所／櫃買中心 OpenAPI；融資融券、投信買賣超、外資持股、成交筆數：證交所／櫃買中心每日公開報表。全部免費公開資料。
+- 抓不到的股票，該條件會標「資料不足」並在條件名單上方註記評估／不足檔數，不會用假資料補。
+- **借券賣出餘額、大股東（400 張以上）持股**沒有免費逐日公開資料，個股頁這兩個區塊標示資料不足（Muse 裡的原版有這兩塊，GitHub 版沒有）。
+- 成交值缺值時以「收盤價 × 成交量」估算（影響第 48、49 條的少數股票）。
+- 個股資料在 `stocks/` 資料夾，一檔一個小檔案（約 2,000 個），點股票時才載入那一檔。每天自動更新會 commit 這些檔案，倉庫會慢慢變大，屬正常；免費額度一般夠用很久。
+- 網頁是公開的，任何人有連結都能看；裡面只有公開股價資料，沒有個人資料。
+- 本頁僅呈現篩選結果，不構成買賣建議。

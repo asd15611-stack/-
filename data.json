@@ -1,7 +1,7 @@
 {
  "title": "台股選股程式",
  "dataAsOf": "2026-12-16",
- "note": "靜態版，資料不會自動更新。第48條夢想加溫本次僅評估1,059檔、933檔資料不足，名單可能未涵蓋資料不足的股票。本頁僅呈現篩選結果，不構成買賣建議。",
+ "note": "自動更新版：GitHub Actions 每週一至週五台灣時間22:00自動更新49條條件名單與個股資料。此為初始資料（2026-12-16，僅第11/12/45/46/48條名單），第一次手動執行 workflow 後即換成完整最新資料。個股頁在第一次更新後才有資料。本頁僅呈現篩選結果，不構成買賣建議。",
  "conditions": [
   {
    "id": 1,
@@ -494,6 +494,66 @@
  ],
  "lists": [
   {
+   "id": 1,
+   "name": "長多新高未過熱",
+   "stocks": [],
+   "note": "初始資料，第一次自動更新（Actions 手動 Run workflow）後顯示名單"
+  },
+  {
+   "id": 2,
+   "name": "長多糾結蓄勢（版本A）",
+   "stocks": [],
+   "note": "初始資料，第一次自動更新（Actions 手動 Run workflow）後顯示名單"
+  },
+  {
+   "id": 3,
+   "name": "逐漸向上突破（版本B）",
+   "stocks": [],
+   "note": "初始資料，第一次自動更新（Actions 手動 Run workflow）後顯示名單"
+  },
+  {
+   "id": 4,
+   "name": "空頭反彈放空點",
+   "stocks": [],
+   "note": "初始資料，第一次自動更新（Actions 手動 Run workflow）後顯示名單"
+  },
+  {
+   "id": 5,
+   "name": "創新低，融資不減",
+   "stocks": [],
+   "note": "初始資料，第一次自動更新（Actions 手動 Run workflow）後顯示名單"
+  },
+  {
+   "id": 6,
+   "name": "資減　且乖離過大",
+   "stocks": [],
+   "note": "初始資料，第一次自動更新（Actions 手動 Run workflow）後顯示名單"
+  },
+  {
+   "id": 7,
+   "name": "投信吃太多，回吐",
+   "stocks": [],
+   "note": "初始資料，第一次自動更新（Actions 手動 Run workflow）後顯示名單"
+  },
+  {
+   "id": 8,
+   "name": "量縮測底完成（版本A）",
+   "stocks": [],
+   "note": "初始資料，第一次自動更新（Actions 手動 Run workflow）後顯示名單"
+  },
+  {
+   "id": 9,
+   "name": "帶量突破新高（版本B）",
+   "stocks": [],
+   "note": "初始資料，第一次自動更新（Actions 手動 Run workflow）後顯示名單"
+  },
+  {
+   "id": 10,
+   "name": "創新高，融資不多",
+   "stocks": [],
+   "note": "初始資料，第一次自動更新（Actions 手動 Run workflow）後顯示名單"
+  },
+  {
    "id": 11,
    "name": "漲倍股（版本A）",
    "stocks": [
@@ -569,7 +629,8 @@
      "changePct": 4.96,
      "turnoverPct": 17.12
     }
-   ]
+   ],
+   "note": ""
   },
   {
    "id": 12,
@@ -5207,7 +5268,200 @@
      "changePct": 1.22,
      "turnoverPct": 0.06
     }
-   ]
+   ],
+   "note": ""
+  },
+  {
+   "id": 13,
+   "name": "走勢偏多",
+   "stocks": [],
+   "note": "初始資料，第一次自動更新（Actions 手動 Run workflow）後顯示名單"
+  },
+  {
+   "id": 14,
+   "name": "帶量殺破平台",
+   "stocks": [],
+   "note": "初始資料，第一次自動更新（Actions 手動 Run workflow）後顯示名單"
+  },
+  {
+   "id": 15,
+   "name": "不破底，創新高",
+   "stocks": [],
+   "note": "初始資料，第一次自動更新（Actions 手動 Run workflow）後顯示名單"
+  },
+  {
+   "id": 16,
+   "name": "近日創新高",
+   "stocks": [],
+   "note": "初始資料，第一次自動更新（Actions 手動 Run workflow）後顯示名單"
+  },
+  {
+   "id": 17,
+   "name": "近日創新低",
+   "stocks": [],
+   "note": "初始資料，第一次自動更新（Actions 手動 Run workflow）後顯示名單"
+  },
+  {
+   "id": 18,
+   "name": "小型股向上突破",
+   "stocks": [],
+   "note": "初始資料，第一次自動更新（Actions 手動 Run workflow）後顯示名單"
+  },
+  {
+   "id": 19,
+   "name": "旱地拔蔥股",
+   "stocks": [],
+   "note": "初始資料，第一次自動更新（Actions 手動 Run workflow）後顯示名單"
+  },
+  {
+   "id": 20,
+   "name": "創20日新高",
+   "stocks": [],
+   "note": "初始資料，第一次自動更新（Actions 手動 Run workflow）後顯示名單"
+  },
+  {
+   "id": 21,
+   "name": "創20日新低",
+   "stocks": [],
+   "note": "初始資料，第一次自動更新（Actions 手動 Run workflow）後顯示名單"
+  },
+  {
+   "id": 22,
+   "name": "有大戶翻滾跡象",
+   "stocks": [],
+   "note": "初始資料，第一次自動更新（Actions 手動 Run workflow）後顯示名單"
+  },
+  {
+   "id": 23,
+   "name": "高檔爆量後破底",
+   "stocks": [],
+   "note": "初始資料，第一次自動更新（Actions 手動 Run workflow）後顯示名單"
+  },
+  {
+   "id": 24,
+   "name": "受到空頭狙擊的股",
+   "stocks": [],
+   "note": "初始資料，第一次自動更新（Actions 手動 Run workflow）後顯示名單"
+  },
+  {
+   "id": 25,
+   "name": "均張放大價糾結",
+   "stocks": [],
+   "note": "初始資料，第一次自動更新（Actions 手動 Run workflow）後顯示名單"
+  },
+  {
+   "id": 26,
+   "name": "主力股",
+   "stocks": [],
+   "note": "初始資料，第一次自動更新（Actions 手動 Run workflow）後顯示名單"
+  },
+  {
+   "id": 27,
+   "name": "均張放大價量增",
+   "stocks": [],
+   "note": "初始資料，第一次自動更新（Actions 手動 Run workflow）後顯示名單"
+  },
+  {
+   "id": 28,
+   "name": "被異常放空",
+   "stocks": [],
+   "note": "初始資料，第一次自動更新（Actions 手動 Run workflow）後顯示名單"
+  },
+  {
+   "id": 29,
+   "name": "糾結後向下",
+   "stocks": [],
+   "note": "初始資料，第一次自動更新（Actions 手動 Run workflow）後顯示名單"
+  },
+  {
+   "id": 30,
+   "name": "特定籌碼操作股（版本A）",
+   "stocks": [],
+   "note": "初始資料，第一次自動更新（Actions 手動 Run workflow）後顯示名單"
+  },
+  {
+   "id": 31,
+   "name": "特定籌碼操作股（版本B）",
+   "stocks": [],
+   "note": "初始資料，第一次自動更新（Actions 手動 Run workflow）後顯示名單"
+  },
+  {
+   "id": 32,
+   "name": "多頭高檔整理",
+   "stocks": [],
+   "note": "初始資料，第一次自動更新（Actions 手動 Run workflow）後顯示名單"
+  },
+  {
+   "id": 33,
+   "name": "短多回檔買點",
+   "stocks": [],
+   "note": "初始資料，第一次自動更新（Actions 手動 Run workflow）後顯示名單"
+  },
+  {
+   "id": 34,
+   "name": "高檔爆量空頭走勢",
+   "stocks": [],
+   "note": "初始資料，第一次自動更新（Actions 手動 Run workflow）後顯示名單"
+  },
+  {
+   "id": 35,
+   "name": "反彈.跌深融資減",
+   "stocks": [],
+   "note": "初始資料，第一次自動更新（Actions 手動 Run workflow）後顯示名單"
+  },
+  {
+   "id": 36,
+   "name": "我只要最強",
+   "stocks": [],
+   "note": "初始資料，第一次自動更新（Actions 手動 Run workflow）後顯示名單"
+  },
+  {
+   "id": 37,
+   "name": "量縮創20日新低",
+   "stocks": [],
+   "note": "初始資料，第一次自動更新（Actions 手動 Run workflow）後顯示名單"
+  },
+  {
+   "id": 38,
+   "name": "量縮跌破5日線",
+   "stocks": [],
+   "note": "初始資料，第一次自動更新（Actions 手動 Run workflow）後顯示名單"
+  },
+  {
+   "id": 39,
+   "name": "神秘右上角",
+   "stocks": [],
+   "note": "初始資料，第一次自動更新（Actions 手動 Run workflow）後顯示名單"
+  },
+  {
+   "id": 40,
+   "name": "多頭量縮整理",
+   "stocks": [],
+   "note": "初始資料，第一次自動更新（Actions 手動 Run workflow）後顯示名單"
+  },
+  {
+   "id": 41,
+   "name": "多頭環境沒有賣壓",
+   "stocks": [],
+   "note": "初始資料，第一次自動更新（Actions 手動 Run workflow）後顯示名單"
+  },
+  {
+   "id": 42,
+   "name": "冷門股轉熱",
+   "stocks": [],
+   "note": "初始資料，第一次自動更新（Actions 手動 Run workflow）後顯示名單"
+  },
+  {
+   "id": 43,
+   "name": "夢想起飛",
+   "stocks": [],
+   "note": "初始資料，第一次自動更新（Actions 手動 Run workflow）後顯示名單"
+  },
+  {
+   "id": 44,
+   "name": "引擎全開",
+   "stocks": [],
+   "note": "初始資料，第一次自動更新（Actions 手動 Run workflow）後顯示名單"
   },
   {
    "id": 45,
@@ -5389,7 +5643,8 @@
      "changePct": 3.38,
      "turnoverPct": 0.01
     }
-   ]
+   ],
+   "note": ""
   },
   {
    "id": 46,
@@ -5627,7 +5882,14 @@
      "changePct": 4.96,
      "turnoverPct": 17.12
     }
-   ]
+   ],
+   "note": ""
+  },
+  {
+   "id": 47,
+   "name": "築夢",
+   "stocks": [],
+   "note": "初始資料，第一次自動更新（Actions 手動 Run workflow）後顯示名單"
   },
   {
    "id": 48,
@@ -5721,7 +5983,14 @@
      "changePct": -0.65,
      "turnoverPct": 54.97
     }
-   ]
+   ],
+   "note": ""
+  },
+  {
+   "id": 49,
+   "name": "成交金額創120日新高",
+   "stocks": [],
+   "note": "初始資料，第一次自動更新（Actions 手動 Run workflow）後顯示名單"
   }
  ]
 }
