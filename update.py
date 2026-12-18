@@ -481,8 +481,14 @@ def main():
                 failed.append(st["code"]); print("日線失敗", st["code"], e, file=sys.stderr)
     if not bars_map:
         print("日線全數失敗，中止", file=sys.stderr); sys.exit(1)
-    asof = max(b[-1]["date"] for b in bars_map.values() if b)
-    print("資料日期", asof, "成功", len(bars_map), "失敗", len(failed))
+    # 資料日期取「最常見的最後一根K線日期」，不能取最大值：
+    # Yahoo 各檔更新時間不一，少數檔先更新到當天時，取最大值會把
+    # 其餘還停在前一交易日的股票全部誤判資料不足（2026-12-17 實測只剩7檔）。
+    from collections import Counter
+    last_dates = Counter(b[-1]["date"] for b in bars_map.values() if b)
+    asof = last_dates.most_common(1)[0][0]
+    print("資料日期", asof, "成功", len(bars_map), "失敗", len(failed),
+          "最後K線日期分布", dict(sorted(last_dates.items())[-5:]))
 
     s = a.extra_scale
     extra = fetch_extra(int(175*s) or 1, int(90*s) or 1, int(55*s) or 1, int(25*s) or 1)
@@ -493,9 +499,16 @@ def main():
     insufficient = {i: 0 for i in SCREEN_IDS}
     evaluated = {i: 0 for i in SCREEN_IDS}
     multi_map = {}
+    asof_date = datetime.date.fromisoformat(asof)
     for st in items:
         bars = bars_map.get(st["code"])
-        if not bars or bars[-1]["date"] != asof or len(bars) < 60:
+        if bars:
+            # 截到資料日期為止（少數檔已有更新的盤中/次日K線不採用，維持全市場同一基準日）
+            bars = [b for b in bars if b["date"] <= asof]
+        # 容許最後K線落後資料日期數天（Yahoo更新延遲、停牌、假日差異），
+        # 用該股最新一根K線評估；落後超過10天才視為資料不足。
+        if (not bars or len(bars) < 60
+                or (asof_date - datetime.date.fromisoformat(bars[-1]["date"])).days > 10):
             for i in SCREEN_IDS: insufficient[i] += 1
             continue
         x = Ind(st, bars, extra)
