@@ -539,7 +539,7 @@
    "market": "上櫃",
    "close": 250.5,
    "changePct": 9.87,
-   "turnoverPct": 3.57,
+   "turnoverPct": 3.51,
    "conditions": "第13條、第16條、第20條、第32條、第36條、第39條、第40條、第42條、第48條"
   },
   {
@@ -3679,7 +3679,7 @@
    "name": "全福生技",
    "market": "上市",
    "close": 23.09,
-   "changePct": -4.18,
+   "changePct": -3.11,
    "turnoverPct": 0.29,
    "conditions": "第17條、第21條、第37條"
   },
@@ -17187,7 +17187,7 @@
      "market": "上櫃",
      "close": 250.5,
      "changePct": 9.87,
-     "turnoverPct": 3.57
+     "turnoverPct": 3.51
     },
     {
      "code": "8416",
@@ -20336,7 +20336,7 @@
      "market": "上櫃",
      "close": 250.5,
      "changePct": 9.87,
-     "turnoverPct": 3.57
+     "turnoverPct": 3.51
     },
     {
      "code": "8416",
@@ -20998,7 +20998,7 @@
      "name": "全福生技",
      "market": "上市",
      "close": 23.09,
-     "changePct": -4.18,
+     "changePct": -3.11,
      "turnoverPct": 0.29
     },
     {
@@ -25476,7 +25476,7 @@
      "market": "上櫃",
      "close": 250.5,
      "changePct": 9.87,
-     "turnoverPct": 3.57
+     "turnoverPct": 3.51
     },
     {
      "code": "8299",
@@ -26242,7 +26242,7 @@
      "name": "全福生技",
      "market": "上市",
      "close": 23.09,
-     "changePct": -4.18,
+     "changePct": -3.11,
      "turnoverPct": 0.29
     },
     {
@@ -28621,7 +28621,7 @@
      "market": "上櫃",
      "close": 250.5,
      "changePct": 9.87,
-     "turnoverPct": 3.57
+     "turnoverPct": 3.51
     }
    ],
    "note": "評估 1989 檔、資料不足 13 檔"
@@ -31024,7 +31024,7 @@
      "market": "上櫃",
      "close": 250.5,
      "changePct": 9.87,
-     "turnoverPct": 3.57
+     "turnoverPct": 3.51
     }
    ],
    "note": "評估 1991 檔、資料不足 11 檔"
@@ -31694,7 +31694,7 @@
      "name": "全福生技",
      "market": "上市",
      "close": 23.09,
-     "changePct": -4.18,
+     "changePct": -3.11,
      "turnoverPct": 0.29
     },
     {
@@ -34205,7 +34205,7 @@
      "market": "上櫃",
      "close": 250.5,
      "changePct": 9.87,
-     "turnoverPct": 3.57
+     "turnoverPct": 3.51
     }
    ],
    "note": "評估 1991 檔、資料不足 11 檔"
@@ -34596,7 +34596,7 @@
      "market": "上櫃",
      "close": 250.5,
      "changePct": 9.87,
-     "turnoverPct": 3.57
+     "turnoverPct": 3.51
     }
    ],
    "note": "評估 1991 檔、資料不足 11 檔"
@@ -35562,7 +35562,7 @@
      "market": "上櫃",
      "close": 250.5,
      "changePct": 9.87,
-     "turnoverPct": 3.57
+     "turnoverPct": 3.51
     },
     {
      "code": "8415",
@@ -37052,7 +37052,7 @@
      "market": "上櫃",
      "close": 250.5,
      "changePct": 9.87,
-     "turnoverPct": 3.57
+     "turnoverPct": 3.51
     }
    ],
    "note": "評估 1989 檔、資料不足 13 檔"
